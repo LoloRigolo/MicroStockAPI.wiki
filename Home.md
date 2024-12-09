@@ -1,7 +1,7 @@
 Welcome to the MicroStockAPI wiki!
 
 Ceci est un projet annuel B3
-@Author : Favand Nolan//Cesana-Rale Lorenzo 
+@Author : Favand Nolan/Mahamat Mariam/Cesana-Rale Lorenzo 
 
 MileStones : 
 - KickOff -> 10/25/2024 avec le professeurs
