@@ -12,3 +12,4 @@ Une dizaine de questions à préparer sur la structure du projet.
 * Faut-il créer des seuils d’alerte personnalisables (spécifiques à certains produits/magasins) ?
 * Quelles sont vos principales attentes pour le visuel du site ?
 * Y a-t-il besoin d’une interface de gestion des microservices (démarrage/arrêt, etc.) ?
+* Faut-il enregistrer des logs sur le serveur pour suivre les modifications apportées à la base de données, etc. ?
