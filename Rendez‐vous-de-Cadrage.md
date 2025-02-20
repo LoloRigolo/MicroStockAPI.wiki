@@ -16,4 +16,19 @@ Une dizaine de questions à préparer sur la structure du projet.
 
 
 ### Réponses :
-*
+*Tableau de bord interactif : rentabilisé les moyens.
+*Automatisé des rapport par mail au magasins concernés.
+*Opter pour des MAJ automatiques a chaque modification.
+*Pas de contact entre magasins mais possibilité d'achat entre eux.
+*Téléchargement après demande.
+*ROLES: admin ,sous Admin ,gérant. 
+- Admin : Gestion complète des utilisateurs et des paramètres.
+  - Gérant: Supervision des opérations de stock. Demande de validation de admin 
+* PMV sans mobile. 
+*Permettre aux gérant de définir des seuils d'alerte selon leurs besoins spécifiques.
+* CARTE BLANCHE. Navigation facile.
+* Oui, permettant une surveillance et une maintenance facile.
+* Oui, l'enregistrement des logs est essentiel pour la traçabilité des données et l'audit.
+
+
+ 
